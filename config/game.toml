@@ -1,0 +1,171 @@
+[elf]
+path = "assets/SLPS_204.20"
+entry = 0x0010013C
+out = "generated/game"
+library = "UltramanNexus.dll"
+partitions = 32
+
+[functions]
+
+[symbols]
+sceSifInitCmd = 0x00319CC8
+sceSifExitCmd = 0x00319F48
+sceSifInitRpc = 0x0031A428
+sceSifExitRpc = 0x0031A5C8
+sceSifGetOtherData = 0x0031A908
+sceSifBindRpc = 0x0031ABD0
+sceSifCallRpc = 0x0031ADB0
+sceSifCheckStatRpc = 0x0031AFB0
+sceSifInitIopHeap = 0x0031F118
+sceSifAllocIopHeap = 0x0031F1A0
+sceSifAllocSysMemory = 0x0031F210
+sceSifFreeSysMemory = 0x0031F290
+sceSifFreeIopHeap = 0x0031F308
+sceSifLoadFileInit = 0x0031F668
+sceSifLoadModuleBuffer = 0x0031FE00
+sceSifLoadModule = 0x00320068
+sceSifSyncIop = 0x00320548
+sceSifRebootIop = 0x00320598
+
+sceOpen = 0x0031C1F0
+sceClose = 0x0031C480
+sceLseek = 0x0031C5F8
+sceRead = 0x0031C838
+sceWrite = 0x0031CAA8
+
+sceCdCallback = 0x002C99C8
+sceCdLayerSearchFile = 0x002C9FD0
+sceCdSearchFile = 0x002CA2D0
+sceCdNcmdDiskReady = 0x002CA448
+sceCdSync = 0x002CA4E0
+sceCdSyncS = 0x002CA580
+sceCdInit = 0x002CA7F8
+sceCdDiskReady_old = 0x002CAAE0
+sceCdDiskReady = 0x002CACF8
+sceCdRead = 0x002CAF18
+sceCdSeek = 0x002CB0F8
+sceCdGetError = 0x002CB1A8
+sceCdBreak = 0x002CB240
+sceCdMmode = 0x002CB2F8
+sceCdReadClock = 0x002CB3F0
+
+scePadInit = 0x002C7A50
+scePadInit2 = 0x002C7BE8
+scePadEnd = 0x002C7CE0
+scePadPortOpen = 0x002C7EA8
+scePadPortClose = 0x002C80A8
+scePadGetFrameCount = 0x002C82A0
+scePadRead = 0x002C82F8
+scePadGetState = 0x002C8370
+scePadGetReqState = 0x002C84D8
+scePadInfoAct = 0x002C8568
+scePadInfoComb = 0x002C8680
+scePadInfoMode = 0x002C8798
+scePadSetMainMode = 0x002C88D0
+scePadSetActDirect = 0x002C8988
+scePadSetActAlign = 0x002C8A50
+scePadGetButtonMask = 0x002C8B28
+scePadSetButtonInfo = 0x002C8BD8
+scePadInfoPressMode = 0x002C8C88
+scePadEnterPressMode = 0x002C8D1C
+scePadExitPressMode = 0x002C8D74
+scePadGetPortMax = 0x002C8E88
+scePadGetSlotMax = 0x002C8EF0
+
+sceMcInit = 0x002CB990
+sceMcEnd = 0x002CBBB8
+sceMcChangeThreadPriority = 0x002CBC20
+sceMcGetSlotMax = 0x002CBCE0
+sceMcOpen = 0x002CBDA0
+sceMcMkdir = 0x002CBEC8
+sceMcClose = 0x002CBF00
+sceMcSeek = 0x002CBFC0
+sceMcRead = 0x002CC150
+sceMcWrite = 0x002CC268
+sceMcSync = 0x002CC3E0
+sceMcGetInfo = 0x002CC500
+sceMcGetDir = 0x002CC6F0
+sceMcChdir = 0x002CC8D0
+sceMcFormat = 0x002CCA10
+sceMcDelete = 0x002CCAE0
+sceMcFlush = 0x002CCC00
+sceMcSetFileInfo = 0x002CCCC0
+sceMcRename = 0x002CCE90
+sceMcGetEntSpace = 0x002CD0B8
+
+sceSdRemoteInit = 0x002CD8D8
+sceSdTransToIOP = 0x002CD988
+sceSdRemote = 0x002CDA30
+sceSdRemoteCallbackInit = 0x002CDDB8
+
+sceMpegCreate = 0x002CE6C0
+sceMpegInit = 0x002CF268
+sceMpegDelete = 0x002CF318
+sceMpegAddBs = 0x002CF320
+sceMpegGetPicture = 0x002CF360
+sceMpegGetPictureRAW8 = 0x002CF3A8
+sceMpegReset = 0x002CF400
+sceMpegIsEnd = 0x002CF480
+
+[[vu1_program]]
+hash = "0x8792f691824c049e"
+entry = 0x2AA8
+elf = 0x0036D530
+base = 0x2AA8
+size = 0x0010
+
+[[vu1_program]]
+hash = "0x9edc76918391a8d3"
+entry = 0x2D78
+elf = 0x0036D530
+base = 0x2D78
+size = 0x0010
+
+[[vu1_program]]
+hash = "0x6bac70e723b831b5"
+entry = 0x0000
+elf = 0x00377150
+base = 0x0000
+size = 0x0D30
+
+[[vu1_program]]
+hash = "0x9edcfc624bc9aa3f"
+entry = 0x0000
+elf = 0x003248C0
+base = 0x0000
+size = 0x0168
+
+[[vu1_program]]
+hash = "0xdf5bc3d653c6491d"
+entry = 0x0000
+elf = 0x003B7A60
+base = 0x0000
+size = 0x1000
+
+[[vu1_program]]
+hash = "0x891536918245e698"
+entry = 0x2B50
+elf = 0x0036D530
+base = 0x2B50
+size = 0x0010
+
+[[vu1_program]]
+hash = "0x8aa9f69182475538"
+entry = 0x2B08
+elf = 0x0036D530
+base = 0x2B08
+size = 0x0010
+
+[[vu1_program]]
+hash = "0x56d98cdbf5a350d8"
+entry = 0x0000
+elf = 0x003ED530
+base = 0x0000
+size = 0x0DD8
+
+[[vu1_program]]
+hash = "0x5471d6320b596863"
+entry = 0x0000
+elf = 0x003C7440
+base = 0x0000
+size = 0x1040

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_mods">Mods</string>
+    <string name="mods_empty">No mods installed in model_mods/</string>
+    <string name="mods_replace_target">Replace: %1$s ▾</string>
+    <string name="mods_picker_title">Replace Character — %1$s</string>
+    <string name="mods_picker_none">None (Disabled)</string>
+    <string name="mods_picker_cancel">Cancel</string>
+    <string name="mods_remove">Remove</string>
+    <string name="mods_installing">Installing…</string>
+    <string name="update_available">UPDATE AVAILABLE</string>
+    <string name="update_download">DOWNLOAD</string>
+    <string name="update_later">LATER</string>
+    <string name="tab_credits">Credits</string>
+    <string name="sec_support">Support</string>
+    <string name="opt_support_dev">Support the Developer</string>
+    <string name="btn_donate">DONATE</string>
+</resources>

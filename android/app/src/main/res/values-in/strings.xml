@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_mods">Mod</string>
+    <string name="mods_empty">Belum ada mod terpasang di model_mods/</string>
+    <string name="mods_replace_target">Ganti: %1$s ▾</string>
+    <string name="mods_picker_title">Ganti Karakter — %1$s</string>
+    <string name="mods_picker_none">Tidak Ada (Nonaktif)</string>
+    <string name="mods_picker_cancel">Batal</string>
+    <string name="mods_remove">Hapus</string>
+    <string name="mods_installing">Memasang…</string>
+    <string name="update_available">UPDATE TERSEDIA</string>
+    <string name="update_download">UNDUH</string>
+    <string name="update_later">NANTI</string>
+    <string name="tab_credits">Kredit</string>
+    <string name="sec_support">Dukungan</string>
+    <string name="opt_support_dev">Dukung Developer</string>
+    <string name="btn_donate">DONASI</string>
+</resources>

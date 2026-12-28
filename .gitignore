@@ -1,0 +1,9 @@
+assets/
+generated/
+pgo/
+out/
+logs/
+memcards*/
+CrashDumps/
+*.zip
+settings.toml
